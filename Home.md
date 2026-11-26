@@ -8,9 +8,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 - [#25 — Wiki worker queues](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — Awaiting human approval. PR: [#26](https://github.com/milyin/hermes-herdr-github-project-manager/pull/26); panes: `wN:pR`, `wN:pQ`, `wN:pN` (closed), `wN:pP` (closed); review head: `9a464be367afa2693a3d9e1eae22d0398bd0d1fc`; feedback: `github:review:6081063766`, `github:comment:7203973393`, `github:review:6079028991`, `01a218d8-faca-7b42-a67a-70018c13775c#1`, `01a218d8-faca-7b42-a67a-70018c13775c#2`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#1`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#2`.
 
+- [#10 — Model setup for workers](https://github.com/milyin/hermes-herdr-github-project-manager/issues/10) — Worker App identity verification failed. Pane: `wN:pW`; turn: `01a21a0a-0da4-7cf3-a2a0-36c62bc66b3c`.
+
 ## In progress
 
-- [#10 — Model setup for workers](https://github.com/milyin/hermes-herdr-github-project-manager/issues/10) — Implementing. Pane: `wN:pW`; turn: `01a21a0a-0da4-7cf3-a2a0-36c62bc66b3c`.
+_None._
 
 ## In review
 
