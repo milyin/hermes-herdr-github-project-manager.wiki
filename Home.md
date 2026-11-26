@@ -13,7 +13,7 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-_None._
+- [#19 — Reviewer pane cannot use scoped GitHub App](https://github.com/milyin/hermes-herdr-github-project-manager/issues/19) — implementer `wN:pF` accepted `01a21893-aeff-7b33-ace6-1385f5e5bdb2`, labeled `#19:#-`. Investigating the reviewer App access blocker for PR #18. No PR, review head, or assigned feedback yet.
 
 ## In review
 
