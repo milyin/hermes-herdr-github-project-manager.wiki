@@ -11,11 +11,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-- [#7 — Implementer launch leaves an unverified Codex pane occupying the worker slot](https://github.com/milyin/hermes-herdr-github-project-manager/issues/7) — [PR #17](https://github.com/milyin/hermes-herdr-github-project-manager/pull/17). Assigned panes: implementer `wN:p8` (admitted follow-up `01a21828-f165-73f0-9241-1ad3269d71d2`), reviewer `wN:p4` (completed `01a217dc-5f18-7213-ae31-a2ffbf1bf7b7`), both labeled `#7:#17`. Former panes `wM:p9` and `wM:pA` unavailable here. Reviewed heads: `503ddd0bd49e6a18d7d9e3f47ad4d080c419a5ca` (current, changes requested), `4aa2b5c37f3658031127aec8c0b1c36cf0d4809f` (changes requested). Assigned feedback IDs `01a217dc-5f18-7213-ae31-a2ffbf1bf7b7#1` (escalate a verified managed turn after a lost reply) and `01a217dc-5f18-7213-ae31-a2ffbf1bf7b7#2` (guard cleanup against an operator turn starting) sent directly to the implementer. Prior assigned feedback `01a217ae-0c2f-7980-80a7-f62980314e94#1` (proven no-write retries verified) and `01a217ae-0c2f-7980-80a7-f62980314e94#2` (lost-reply escalation still incomplete).
+_None._
 
 ## In review
 
-_None._
+- [#7 — Implementer launch leaves an unverified Codex pane occupying the worker slot](https://github.com/milyin/hermes-herdr-github-project-manager/issues/7) — [PR #17](https://github.com/milyin/hermes-herdr-github-project-manager/pull/17). Assigned panes: implementer `wN:p8` (completed `01a21828-f165-73f0-9241-1ad3269d71d2`), reviewer `wN:p4` (admitted follow-up `01a21830-26c0-7532-b0db-cb28109034e3`), both labeled `#7:#17`. Former panes `wM:p9` and `wM:pA` unavailable here. Review heads: `74b08598323e4ee3f4e496963b6fa72a367ba1e8` (current, verdict pending; Python 3.10/3.12 CI passed), `503ddd0bd49e6a18d7d9e3f47ad4d080c419a5ca` and `4aa2b5c37f3658031127aec8c0b1c36cf0d4809f` (changes requested). Assigned feedback IDs `01a217dc-5f18-7213-ae31-a2ffbf1bf7b7#1` (hold ambiguous turns; active escalation requires verified agent-manager turn identity) and `01a217dc-5f18-7213-ae31-a2ffbf1bf7b7#2` (defer unsafe closure; automatic cleanup requires serialized idle verification) pending review. Earlier IDs `01a217ae-0c2f-7980-80a7-f62980314e94#1` (proven no-write retries verified) and `01a217ae-0c2f-7980-80a7-f62980314e94#2` (lost-reply escalation). Reviewer received the implementation findings, dependencies and stale PR description directly.
 
 ## Done
 
