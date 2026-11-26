@@ -13,11 +13,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-- [#12 — Deliver complete worker handoffs through terminal sessions](https://github.com/milyin/hermes-herdr-github-project-manager/issues/12) — implementer `wN:pD`, labeled `#12:#-`, accepted `01a21877-fa05-7712-81a5-26849dcf3c5a`. Working on self-contained handoffs, verbatim transport, and PR review publication. No PR, review head, or assigned feedback yet.
+_None._
 
 ## In review
 
-_None._
+- [#12 — Deliver complete worker handoffs through terminal sessions](https://github.com/milyin/hermes-herdr-github-project-manager/issues/12) — [PR #21](https://github.com/milyin/hermes-herdr-github-project-manager/pull/21), head `e692394759559d7af0984807c950d2ee33b3d0ba`. Implementer `wN:pD` completed `01a21877-fa05-7712-81a5-26849dcf3c5a`; reviewer `wN:pE` accepted `01a21882-d44f-76d1-a117-bf040952986f`. Both labeled `#12:#21`. CI passed on Python 3.10/3.12. Verdict pending; no assigned feedback yet. Review includes the known 32 KiB prompt limit.
 
 ## Done
 
