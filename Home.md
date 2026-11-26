@@ -8,9 +8,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 - [#25 — Wiki worker queues](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — Awaiting human approval. PR: [#26](https://github.com/milyin/hermes-herdr-github-project-manager/pull/26); panes: `wN:pR`, `wN:pQ`, `wN:pN` (closed), `wN:pP` (closed); review head: `9db45cdbcea43bbef9be6c94c8e600b0a0732e53`; feedback: `github:review:6079028991`, `01a218d8-faca-7b42-a67a-70018c13775c#1`, `01a218d8-faca-7b42-a67a-70018c13775c#2`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#1`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#2`.
 
+- [#13 — Guarded worker pane closure](https://github.com/milyin/hermes-herdr-github-project-manager/issues/13) — Implementer App identity verification failed; base conflict pending. PR: [#18](https://github.com/milyin/hermes-herdr-github-project-manager/pull/18); panes: `wN:pS`, `wN:p9` (closed), `wN:pA` (closed); target head: `0ebadbbab2f99df5b750ea9de3714b5aa9126783`; feedback: `github:pr18:b5f576975d479ca2915865fde8292014bdc8fa05:conflict`, `github:pr18:0ebadbbab2f99df5b750ea9de3714b5aa9126783:conflict`.
+
 ## In progress
 
-- [#13 — Guarded worker pane closure](https://github.com/milyin/hermes-herdr-github-project-manager/issues/13) — Resolving base conflict. PR: [#18](https://github.com/milyin/hermes-herdr-github-project-manager/pull/18); panes: `wN:pS`, `wN:p9` (closed), `wN:pA` (closed); target head: `0ebadbbab2f99df5b750ea9de3714b5aa9126783`; feedback: `github:pr18:b5f576975d479ca2915865fde8292014bdc8fa05:conflict`, `github:pr18:0ebadbbab2f99df5b750ea9de3714b5aa9126783:conflict`.
+_None._
 
 ## In review
 
