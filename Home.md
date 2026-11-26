@@ -17,9 +17,11 @@ _None._
 
 ## In review
 
-- [#12 — Deliver complete worker handoffs through terminal sessions](https://github.com/milyin/hermes-herdr-github-project-manager/issues/12) — [PR #21](https://github.com/milyin/hermes-herdr-github-project-manager/pull/21), head `639c704a12e56477518a5988cbcc5810a8187bba`. Implementer `wN:pD` completed `01a21888-1cd5-7a52-a83f-592549de05a1`; reviewer `wN:pE` accepted `01a2188d-a61d-7e23-a266-b12d158b17c4`. Both labeled `#12:#21`. Assigned feedback `01a21882-d44f-76d1-a117-bf040952986f#1` (oversized handoffs), from head `e692394759559d7af0984807c950d2ee33b3d0ba` (changes requested), awaiting verification. CI passed on Python 3.10/3.12. Indivisible handoffs above 32 KiB still require runtime support.
+_None._
 
 ## Done
+
+- [#12 — Deliver complete worker handoffs through terminal sessions](https://github.com/milyin/hermes-herdr-github-project-manager/issues/12) — [PR #21](https://github.com/milyin/hermes-herdr-github-project-manager/pull/21) merged into `main` as `639c31745f909b04dc80571563b61b981b422ee1`. Clean review of `639c704a12e56477518a5988cbcc5810a8187bba` by `wN:pE` (`01a2188d-a61d-7e23-a266-b12d158b17c4`); Python 3.10/3.12 CI passed. Feedback `01a21882-d44f-76d1-a117-bf040952986f#1` from `e692394759559d7af0984807c950d2ee33b3d0ba` verified resolved. Implementer `wN:pD` (turn `01a21888-1cd5-7a52-a83f-592549de05a1`) and reviewer `wN:pE` (`#12:#21`) pending closure. Indivisible handoffs above 32 KiB still require runtime support.
 
 - [#16 — Investigate periodic watchdog prompts when worker capacity is full](https://github.com/milyin/hermes-herdr-github-project-manager/issues/16) — [PR #20](https://github.com/milyin/hermes-herdr-github-project-manager/pull/20) squash-merged into `main` as `b0f725f4ab6d798c3a17d7b56f1ebf68d91bdcd4`; issue closed. Head `f258fd2c75d2d897d1e64917745ed28d03a3ef82` received a clean verdict in `01a21872-9af3-76a3-890f-be66e10f5079`; Python 3.10/3.12 CI passed, and GitHub required no approval. No assigned feedback. Closure deferred (`guarded_close_unavailable`): implementer `wN:pB` (turn `01a2186b-16eb-7212-ae76-2a028973db39`) and reviewer `wN:pC` are both still present and pending closure, labeled `#16:#20`. The final capacity check preserves report delivery at full capacity; the historical observation remains unverified, and state can still change after the final check.
 
