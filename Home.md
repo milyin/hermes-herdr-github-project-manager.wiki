@@ -6,14 +6,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## Need attention
 
-- [#19 — Reviewer pane cannot use scoped GitHub App](https://github.com/milyin/hermes-herdr-github-project-manager/issues/19) — [PR #22](https://github.com/milyin/hermes-herdr-github-project-manager/pull/22), head `6534482deeabcb396c724aac7d7ff1a98dec3e15`. Reviewer `wN:pM` blocked in `01a218bb-fc60-7f30-9486-e3ed7adaf2a7`: `Path requires trusted parent directories`. Manager verified the head and passing Python 3.10/3.12 CI; operator rollout and scoped access verification are required before retry. Implementer `wN:pF` (turn `01a21893-aeff-7b33-ace6-1385f5e5bdb2`); both panes labeled `#19:#22`. No assigned feedback.
-
-
-- [#13 — Guarded close leaves finished worker panes open without deferring closure](https://github.com/milyin/hermes-herdr-github-project-manager/issues/13) — [PR #18](https://github.com/milyin/hermes-herdr-github-project-manager/pull/18), current head `0ebadbbab2f99df5b750ea9de3714b5aa9126783`; conflict-free and Python 3.10/3.12 CI passed. Implementer `wN:p9` completed `01a21899-16cb-7713-aff3-e001cd449d85`; feedback `github:pr18:b5f576975d479ca2915865fde8292014bdc8fa05:conflict` resolved. Prior head `b5f576975d479ca2915865fde8292014bdc8fa05` had a blocked verdict from `wN:pA` (`01a2184b-c1e6-77d2-bef3-0eae27c46db1`). Re-review of the new head awaits verified reviewer App access ([#19](https://github.com/milyin/hermes-herdr-github-project-manager/issues/19)). Both panes labeled `#13:#18`.
+_None._
 
 ## In progress
 
-- [#25 — Add Queue subsections to the wiki dashboard](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — [PR #26](https://github.com/milyin/hermes-herdr-github-project-manager/pull/26), `652756f4e0ef8111341b11997119c41fd46ba098` (changes requested). Implementer `wN:pN` accepted `01a218eb-c8de-79f3-88f1-2984bdc388d8`; reviewer `wN:pP` completed `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3`. Both labeled `#25:#26`. Assigned: `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#1` (queue priority on worker-result turns), `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#2` (regression coverage of workflow instructions). Prior review `8f05ab7163f5b7cd845a2a641936e85b12135051`: `01a218d8-faca-7b42-a67a-70018c13775c#1` resolved (configured reviewer routing); `01a218d8-faca-7b42-a67a-70018c13775c#2` partially addressed (table tests pass; remaining coverage tracked in the new finding).
+_None._
 
 ## In review
 
