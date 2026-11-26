@@ -6,6 +6,7 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## Need attention
 
+- [#11 — Cleanup working directory](https://github.com/milyin/hermes-herdr-github-project-manager/issues/11) — [PR #24](https://github.com/milyin/hermes-herdr-github-project-manager/pull/24), head `229045df2aeb38d43281126211a3b598341ca579`. **Review interrupted:** `wN:pJ` turn `01a218a9-f15b-7652-9a14-46c5c2d0031d` returned `Codex turn failed` without a verdict or a more specific cause. No GitHub review or findings; Python 3.10/3.12 CI passed. Fresh review needed. Implementer `wN:pG` completed `01a2189d-0009-7091-98d0-4f0a2795caf6`; both panes remain assigned and labeled `#11:#24`. No assigned feedback.
 
 - [#19 — Reviewer pane cannot use scoped GitHub App](https://github.com/milyin/hermes-herdr-github-project-manager/issues/19) — [PR #22](https://github.com/milyin/hermes-herdr-github-project-manager/pull/22), head `6534482deeabcb396c724aac7d7ff1a98dec3e15`, now publishes setup guidance and regression tests; review deferred while the slot is occupied. Live rollout and reviewer access verification still need an operator. Implementer `wN:pF` (turn `01a21893-aeff-7b33-ace6-1385f5e5bdb2`) labeled `#19:#22`. No assigned feedback or review verdict.
 
@@ -17,7 +18,7 @@ _None._
 
 ## In review
 
-- [#11 — Cleanup working directory](https://github.com/milyin/hermes-herdr-github-project-manager/issues/11) — [PR #24](https://github.com/milyin/hermes-herdr-github-project-manager/pull/24), head `229045df2aeb38d43281126211a3b598341ca579`. Reviewer `wN:pJ` accepted `01a218a9-f15b-7652-9a14-46c5c2d0031d`; implementer `wN:pG` completed `01a2189d-0009-7091-98d0-4f0a2795caf6`. Both labeled `#11:#24`. Python 3.10/3.12 CI passed. Verdict pending; no assigned feedback.
+_None._
 
 ## Done
 
