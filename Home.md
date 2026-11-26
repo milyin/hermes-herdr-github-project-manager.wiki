@@ -11,10 +11,11 @@ _None._
 ## In progress
 
 - [#7 — Implementer launch leaves an unverified Codex pane occupying the worker slot](https://github.com/milyin/hermes-herdr-github-project-manager/issues/7) — implementer `wM:p9`, comment `#7:#-`, admitted turn `01a217a1-460d-7e90-8759-d32c5a3bceb3`. PR: none. Review heads: none. Assigned feedback IDs: none.
+- [#14 — Require independent human approval of the exact PR head before any managed merge](https://github.com/milyin/hermes-herdr-github-project-manager/issues/14) — [PR #15](https://github.com/milyin/hermes-herdr-github-project-manager/pull/15). Assigned panes: implementer `wM:p6` (admitted follow-up `01a217a6-7159-7171-9f76-7a32cf26a43d`), reviewer `wM:p7` (completed review `01a217a2-5076-7050-beca-a26b6ea19ed9`). Both comments: `#14:#15`. Reviewed heads: `059712eb92bb39e33f6c458dbcfc36156b4c7198` and `98d19b60f054cc8045ab9dc9b2df17b93e8ed2eb` (changes requested). Prior feedback: `01a21783-befa-7853-8840-17d004f2736e#1` (write boundary still unresolved), `01a21783-befa-7853-8840-17d004f2736e#2` (missing-login dismissal regression passed). Assigned follow-up feedback IDs: `01a217a2-5076-7050-beca-a26b6ea19ed9#1` (restore runtime isolation and verify write denial), `01a217a2-5076-7050-beca-a26b6ea19ed9#2` (dismissal race; no automated write without enforceable approval). Both findings and evidence sent directly in the implementer terminal prompt.
 
 ## In review
 
-- [#14 — Require independent human approval of the exact PR head before any managed merge](https://github.com/milyin/hermes-herdr-github-project-manager/issues/14) — [PR #15](https://github.com/milyin/hermes-herdr-github-project-manager/pull/15). Assigned panes: implementer `wM:p6` (completed turn `01a21787-3f11-7593-85b0-b0f43bcc4e31`), reviewer `wM:p7` (admitted re-review `01a217a2-5076-7050-beca-a26b6ea19ed9`). Both comments: `#14:#15`. Review heads: `059712eb92bb39e33f6c458dbcfc36156b4c7198` (current, verdict pending); `98d19b60f054cc8045ab9dc9b2df17b93e8ed2eb` (changes requested). Implementer report was for intermediate head `3ea9c71a85649301afd452018b81360f9d051fc5`; current head was verified independently on GitHub and includes a subsequent commit changing the merge workflow. Assigned feedback IDs `01a21783-befa-7853-8840-17d004f2736e#1` (write boundary) and `01a21783-befa-7853-8840-17d004f2736e#2` (dismissal evidence) pending verification on the current head. No merge without independent human approval of the exact current head.
+_None._
 
 ## Done
 
