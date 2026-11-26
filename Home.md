@@ -10,11 +10,11 @@ _None._
 
 ## In progress
 
-_None._
+- [#14 — Require independent human approval of the exact PR head before any managed merge](https://github.com/milyin/hermes-herdr-github-project-manager/issues/14) — [PR #15](https://github.com/milyin/hermes-herdr-github-project-manager/pull/15). Assigned panes: implementer `wM:p6` (admitted follow-up `01a21787-3f11-7593-85b0-b0f43bcc4e31`), reviewer `wM:p7` (completed turn `01a21783-befa-7853-8840-17d004f2736e`). Both comments: `#14:#15`. Reviewed head: `98d19b60f054cc8045ab9dc9b2df17b93e8ed2eb` (changes requested). Assigned feedback IDs: `01a21783-befa-7853-8840-17d004f2736e#1` (enforce human-only merging at the write boundary), `01a21783-befa-7853-8840-17d004f2736e#2` (fail closed on incomplete dismissal evidence). Both findings and evidence were sent in the implementer terminal prompt.
 
 ## In review
 
-- [#14 — Require independent human approval of the exact PR head before any managed merge](https://github.com/milyin/hermes-herdr-github-project-manager/issues/14) — [PR #15](https://github.com/milyin/hermes-herdr-github-project-manager/pull/15). Assigned panes: implementer `wM:p6` (completed turn `01a21777-241c-7822-a368-e10ffc876a0f`), reviewer `wM:p7` (admitted turn `01a21783-befa-7853-8840-17d004f2736e`). Both comments: `#14:#15`. Review head: `98d19b60f054cc8045ab9dc9b2df17b93e8ed2eb` (verdict pending). Assigned feedback IDs: none.
+_None._
 
 ## Done
 
