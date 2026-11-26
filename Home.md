@@ -12,11 +12,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-- [#13 — Guarded close leaves finished worker panes open without deferring closure](https://github.com/milyin/hermes-herdr-github-project-manager/issues/13) — assigned implementer `wN:p9`, labeled `#13:#-`; admitted turn `01a21842-b4f9-7503-8b8b-00209d8caaec`. No PR, review head, or assigned feedback yet. Investigating closure verification and deferred retry on `main`, which now includes PR #17.
+_None._
 
 ## In review
 
-_None._
+- [#13 — Guarded close leaves finished worker panes open without deferring closure](https://github.com/milyin/hermes-herdr-github-project-manager/issues/13) — [PR #18](https://github.com/milyin/hermes-herdr-github-project-manager/pull/18). Implementer `wN:p9` completed `01a21842-b4f9-7503-8b8b-00209d8caaec`; reviewer `wN:pA` accepted `01a2184b-c1e6-77d2-bef3-0eae27c46db1` at `b5f576975d479ca2915865fde8292014bdc8fa05` (verdict pending). Both panes labeled `#13:#18`. No assigned feedback yet. PR verifies pane absence before reporting success and records deferred closure on an unverified reply if the pane remains. Python 3.10/3.12 CI passed. Live guarded close is still unavailable for the panes listed under #7.
 
 ## Done
 
