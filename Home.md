@@ -13,11 +13,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-_None._
+- [#11 — Cleanup working directory](https://github.com/milyin/hermes-herdr-github-project-manager/issues/11) — [PR #24](https://github.com/milyin/hermes-herdr-github-project-manager/pull/24), reviewed head `229045df2aeb38d43281126211a3b598341ca579` (changes requested). Implementer `wN:pG` accepted `01a218c0-f869-7a03-b577-12f86bede454`; reviewer `wN:pJ` completed `01a218bd-4090-7482-be75-3816f8e9acee`. Both labeled `#11:#24`. Assigned feedback: `01a218bd-4090-7482-be75-3816f8e9acee#1` (directory identity and confinement), `01a218bd-4090-7482-be75-3816f8e9acee#2` (guarded close bound to terminal and turn), `01a218bd-4090-7482-be75-3816f8e9acee#3` (account for live threads using the directory).
 
 ## In review
 
-- [#11 — Cleanup working directory](https://github.com/milyin/hermes-herdr-github-project-manager/issues/11) — [PR #24](https://github.com/milyin/hermes-herdr-github-project-manager/pull/24), head `229045df2aeb38d43281126211a3b598341ca579`. Reviewer `wN:pJ` accepted retry `01a218bd-4090-7482-be75-3816f8e9acee` after `01a218a9-f15b-7652-9a14-46c5c2d0031d` failed without a verdict. Implementer `wN:pG` completed `01a2189d-0009-7091-98d0-4f0a2795caf6`; both labeled `#11:#24`. No assigned feedback.
+_None._
 
 ## Done
 
