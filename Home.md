@@ -7,17 +7,17 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 ## Need attention
 
 
-- [#19 — Reviewer pane cannot use scoped GitHub App](https://github.com/milyin/hermes-herdr-github-project-manager/issues/19) — publication blocked: the legacy launcher in `wN:pF` rejects the credential path (`Path requires trusted parent directories`). Turn `01a21893-aeff-7b33-ace6-1385f5e5bdb2` produced local documentation and test edits, but no PR or pushed head. The bundled proxy passed isolated role-environment tests. An operator must configure the supported proxy and verify scoped access from the affected worker environments before publication or re-review. Pane label `#19:#-`; no assigned feedback.
+- [#19 — Reviewer pane cannot use scoped GitHub App](https://github.com/milyin/hermes-herdr-github-project-manager/issues/19) — [PR #22](https://github.com/milyin/hermes-herdr-github-project-manager/pull/22), head `6534482deeabcb396c724aac7d7ff1a98dec3e15`, now publishes setup guidance and regression tests; review deferred while the slot is occupied. Live rollout and reviewer access verification still need an operator. Implementer `wN:pF` (turn `01a21893-aeff-7b33-ace6-1385f5e5bdb2`) labeled `#19:#22`. No assigned feedback or review verdict.
 
 - [#13 — Guarded close leaves finished worker panes open without deferring closure](https://github.com/milyin/hermes-herdr-github-project-manager/issues/13) — [PR #18](https://github.com/milyin/hermes-herdr-github-project-manager/pull/18), current head `0ebadbbab2f99df5b750ea9de3714b5aa9126783`; conflict-free and Python 3.10/3.12 CI passed. Implementer `wN:p9` completed `01a21899-16cb-7713-aff3-e001cd449d85`; feedback `github:pr18:b5f576975d479ca2915865fde8292014bdc8fa05:conflict` resolved. Prior head `b5f576975d479ca2915865fde8292014bdc8fa05` had a blocked verdict from `wN:pA` (`01a2184b-c1e6-77d2-bef3-0eae27c46db1`). Re-review of the new head awaits verified reviewer App access ([#19](https://github.com/milyin/hermes-herdr-github-project-manager/issues/19)). Both panes labeled `#13:#18`.
 
 ## In progress
 
-- [#11 — Cleanup working directory](https://github.com/milyin/hermes-herdr-github-project-manager/issues/11) — implementer `wN:pG` accepted `01a2189d-0009-7091-98d0-4f0a2795caf6`, labeled `#11:#-`. Working on safe cleanup of manager-owned worker directories. No PR, review head, or assigned feedback yet.
+_None._
 
 ## In review
 
-_None._
+- [#11 — Cleanup working directory](https://github.com/milyin/hermes-herdr-github-project-manager/issues/11) — [PR #24](https://github.com/milyin/hermes-herdr-github-project-manager/pull/24), head `229045df2aeb38d43281126211a3b598341ca579`. Reviewer `wN:pJ` accepted `01a218a9-f15b-7652-9a14-46c5c2d0031d`; implementer `wN:pG` completed `01a2189d-0009-7091-98d0-4f0a2795caf6`. Both labeled `#11:#24`. Python 3.10/3.12 CI passed. Verdict pending; no assigned feedback.
 
 ## Done
 
