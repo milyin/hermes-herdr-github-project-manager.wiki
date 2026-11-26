@@ -13,7 +13,7 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-_None._
+- [#16 — Investigate periodic watchdog prompts when worker capacity is full](https://github.com/milyin/hermes-herdr-github-project-manager/issues/16) — implementer `wN:pB` accepted turn `01a2186b-16eb-7212-ae76-2a028973db39`, labeled `#16:#-`. Investigating watchdog admission diagnostics and regression coverage in a separate checkout. No PR, review head, or assigned feedback yet.
 
 ## In review
 
