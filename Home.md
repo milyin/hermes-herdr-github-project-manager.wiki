@@ -13,11 +13,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-- [#16 — Investigate periodic watchdog prompts when worker capacity is full](https://github.com/milyin/hermes-herdr-github-project-manager/issues/16) — implementer `wN:pB` accepted turn `01a2186b-16eb-7212-ae76-2a028973db39`, labeled `#16:#-`. Investigating watchdog admission diagnostics and regression coverage in a separate checkout. No PR, review head, or assigned feedback yet.
+_None._
 
 ## In review
 
-_None._
+- [#16 — Investigate periodic watchdog prompts when worker capacity is full](https://github.com/milyin/hermes-herdr-github-project-manager/issues/16) — [PR #20](https://github.com/milyin/hermes-herdr-github-project-manager/pull/20), head `f258fd2c75d2d897d1e64917745ed28d03a3ef82`. Implementer `wN:pB` completed `01a2186b-16eb-7212-ae76-2a028973db39`; reviewer `wN:pC` accepted exact-head review `01a21872-9af3-76a3-890f-be66e10f5079`. Both labeled `#16:#20`. CI passed on Python 3.10/3.12. Verdict pending; no assigned feedback yet. The PR adds a final capacity check and diagnostics; the original report remains unverified, and worker state can still change after the final observation.
 
 ## Done
 
