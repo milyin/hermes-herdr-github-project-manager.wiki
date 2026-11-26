@@ -10,7 +10,7 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-_None._
+- [#10 — Model setup for workers](https://github.com/milyin/hermes-herdr-github-project-manager/issues/10) — Implementing. Pane: `wN:pW`; turn: `01a21a0a-0da4-7cf3-a2a0-36c62bc66b3c`.
 
 ## In review
 
