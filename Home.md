@@ -10,7 +10,7 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-_None._
+- [#13 — Guarded worker pane closure](https://github.com/milyin/hermes-herdr-github-project-manager/issues/13) — Resolving base conflict. PR: [#18](https://github.com/milyin/hermes-herdr-github-project-manager/pull/18); panes: `wN:pS`, `wN:p9` (closed), `wN:pA` (closed); target head: `0ebadbbab2f99df5b750ea9de3714b5aa9126783`; feedback: `github:pr18:b5f576975d479ca2915865fde8292014bdc8fa05:conflict`, `github:pr18:0ebadbbab2f99df5b750ea9de3714b5aa9126783:conflict`.
 
 ## In review
 
