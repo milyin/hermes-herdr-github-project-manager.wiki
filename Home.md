@@ -13,11 +13,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-- [#25 — Wiki worker queues](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — Implementing scheduler checklist. PR: [#26](https://github.com/milyin/hermes-herdr-github-project-manager/pull/26); panes: `wN:pR`, `wN:pQ`, `wN:pN` (closed), `wN:pP` (closed); last reviewed head: `9db45cdbcea43bbef9be6c94c8e600b0a0732e53`; feedback: `github:comment:7203973393`, `github:review:6079028991`, `01a218d8-faca-7b42-a67a-70018c13775c#1`, `01a218d8-faca-7b42-a67a-70018c13775c#2`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#1`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#2`.
+_None._
 
 ## In review
 
-_None._
+- [#25 — Wiki worker queues](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — Scheduler re-review in progress. PR: [#26](https://github.com/milyin/hermes-herdr-github-project-manager/pull/26); panes: `wN:pR`, `wN:pQ`, `wN:pN` (closed), `wN:pP` (closed); assigned review head: `e692ba4bad18f2ff50333b741ed6e48b5de61963`; last reviewed head: `9db45cdbcea43bbef9be6c94c8e600b0a0732e53`; feedback: `github:comment:7203973393`, `github:review:6079028991`, `01a218d8-faca-7b42-a67a-70018c13775c#1`, `01a218d8-faca-7b42-a67a-70018c13775c#2`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#1`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#2`.
 
 ## Done
 
