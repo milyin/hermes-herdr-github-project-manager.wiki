@@ -6,7 +6,7 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## Need attention
 
-- [#14 — Require independent human approval of the exact PR head before any managed merge](https://github.com/milyin/hermes-herdr-github-project-manager/issues/14) — [PR #15](https://github.com/milyin/hermes-herdr-github-project-manager/pull/15), current head `3ea9c71a85649301afd452018b81360f9d051fc5`. Re-review deferred: implementer `wM:p6` is now unlocked but active; its prior completed turn `01a21787-3f11-7593-85b0-b0f43bcc4e31` is queryable, with delivery `none` while active. Reconcile the latest result and PR head when idle before sending to reviewer `wM:p7`. Prior implementation report: scoped reads and one configured wiki page update only; merge-related and target-branch writes denied; legacy or unverifiable sessions held; App-enabled worker admission requires an operator; incomplete dismissal evidence blocks approval. Reported 39 tests and disposable-profile dispatch checks. Pane comments: `#14:#15` on both panes. Prior review: `98d19b60f054cc8045ab9dc9b2df17b93e8ed2eb` (changes requested, turn `01a21783-befa-7853-8840-17d004f2736e`). Assigned feedback IDs `01a21783-befa-7853-8840-17d004f2736e#1` (write boundary) and `01a21783-befa-7853-8840-17d004f2736e#2` (dismissal evidence) reported fixed, pending verification. No merge without independent human approval of the exact current head.
+_None._
 
 ## In progress
 
@@ -14,7 +14,7 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In review
 
-_None._
+- [#14 — Require independent human approval of the exact PR head before any managed merge](https://github.com/milyin/hermes-herdr-github-project-manager/issues/14) — [PR #15](https://github.com/milyin/hermes-herdr-github-project-manager/pull/15). Assigned panes: implementer `wM:p6` (completed turn `01a21787-3f11-7593-85b0-b0f43bcc4e31`), reviewer `wM:p7` (admitted re-review `01a217a2-5076-7050-beca-a26b6ea19ed9`). Both comments: `#14:#15`. Review heads: `059712eb92bb39e33f6c458dbcfc36156b4c7198` (current, verdict pending); `98d19b60f054cc8045ab9dc9b2df17b93e8ed2eb` (changes requested). Implementer report was for intermediate head `3ea9c71a85649301afd452018b81360f9d051fc5`; current head was verified independently on GitHub and includes a subsequent commit changing the merge workflow. Assigned feedback IDs `01a21783-befa-7853-8840-17d004f2736e#1` (write boundary) and `01a21783-befa-7853-8840-17d004f2736e#2` (dismissal evidence) pending verification on the current head. No merge without independent human approval of the exact current head.
 
 ## Done
 
