@@ -6,7 +6,7 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## Need attention
 
-- [#25 — Wiki worker queues](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — GitHub App identity verification fails in implementer runtime. PR: [#26](https://github.com/milyin/hermes-herdr-github-project-manager/pull/26); panes: `wN:pR`, `wN:pQ`, `wN:pN` (closed), `wN:pP` (closed); review head: `0caf9c089f52efc0d76cc171002763a28f573f4e`; feedback: `github:review:6079028991`, `01a218d8-faca-7b42-a67a-70018c13775c#1`, `01a218d8-faca-7b42-a67a-70018c13775c#2`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#1`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#2`.
+- [#25 — Wiki worker queues](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — Implementer sandbox blocks GitHub access; awaiting operator authorization for a network-enabled worker. PR: [#26](https://github.com/milyin/hermes-herdr-github-project-manager/pull/26); panes: `wN:pR`, `wN:pQ`, `wN:pN` (closed), `wN:pP` (closed); review head: `0caf9c089f52efc0d76cc171002763a28f573f4e`; feedback: `github:review:6079028991`, `01a218d8-faca-7b42-a67a-70018c13775c#1`, `01a218d8-faca-7b42-a67a-70018c13775c#2`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#1`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#2`.
 
 ## In progress
 
