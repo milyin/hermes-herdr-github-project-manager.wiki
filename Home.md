@@ -6,7 +6,7 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## Need attention
 
-_None._
+- [#25 — Wiki worker queues](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — Reviewer App access blocked: trusted parent directories. PR: [#26](https://github.com/milyin/hermes-herdr-github-project-manager/pull/26); panes: `wN:pQ`, `wN:pN` (closed), `wN:pP` (closed); review head: `0caf9c089f52efc0d76cc171002763a28f573f4e`; feedback: `01a218d8-faca-7b42-a67a-70018c13775c#1`, `01a218d8-faca-7b42-a67a-70018c13775c#2`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#1`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#2`.
 
 ## In progress
 
@@ -14,7 +14,7 @@ _None._
 
 ## In review
 
-- [#25 — Wiki worker queues](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — Re-review underway. PR: [#26](https://github.com/milyin/hermes-herdr-github-project-manager/pull/26); panes: `wN:pQ`, `wN:pN` (closed), `wN:pP` (closed); review head: `0caf9c089f52efc0d76cc171002763a28f573f4e`; feedback: `01a218d8-faca-7b42-a67a-70018c13775c#1`, `01a218d8-faca-7b42-a67a-70018c13775c#2`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#1`, `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#2`.
+_None._
 
 ## Done
 
