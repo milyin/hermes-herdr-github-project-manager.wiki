@@ -11,11 +11,11 @@ _None._
 ## In progress
 
 - [#7 — Implementer launch leaves an unverified Codex pane occupying the worker slot](https://github.com/milyin/hermes-herdr-github-project-manager/issues/7) — implementer `wM:p9`, comment `#7:#-`, admitted turn `01a217a1-460d-7e90-8759-d32c5a3bceb3`. PR: none. Review heads: none. Assigned feedback IDs: none.
-- [#14 — Require independent human approval of the exact PR head before any managed merge](https://github.com/milyin/hermes-herdr-github-project-manager/issues/14) — [PR #15](https://github.com/milyin/hermes-herdr-github-project-manager/pull/15). Assigned panes: implementer `wM:p6` (admitted follow-up `01a217a6-7159-7171-9f76-7a32cf26a43d`), reviewer `wM:p7` (completed review `01a217a2-5076-7050-beca-a26b6ea19ed9`). Both comments: `#14:#15`. Reviewed heads: `059712eb92bb39e33f6c458dbcfc36156b4c7198` and `98d19b60f054cc8045ab9dc9b2df17b93e8ed2eb` (changes requested). Prior feedback: `01a21783-befa-7853-8840-17d004f2736e#1` (write boundary still unresolved), `01a21783-befa-7853-8840-17d004f2736e#2` (missing-login dismissal regression passed). Assigned follow-up feedback IDs: `01a217a2-5076-7050-beca-a26b6ea19ed9#1` (restore runtime isolation and verify write denial), `01a217a2-5076-7050-beca-a26b6ea19ed9#2` (dismissal race; no automated write without enforceable approval). Both findings and evidence sent directly in the implementer terminal prompt.
+
 
 ## In review
 
-_None._
+- [#14 — Require independent human approval of the exact PR head before any managed merge](https://github.com/milyin/hermes-herdr-github-project-manager/issues/14) — [PR #15](https://github.com/milyin/hermes-herdr-github-project-manager/pull/15). Assigned panes: implementer `wM:p6` (completed follow-up `01a217a6-7159-7171-9f76-7a32cf26a43d`), reviewer `wM:p7` (admitted re-review `01a217ab-ea6e-7660-baa1-23f585ac6b13`). Both comments: `#14:#15`. Review heads: `beb617a6a7bf8cb5737c267e9abed6828e4bedf3` (current; verdict pending); `059712eb92bb39e33f6c458dbcfc36156b4c7198` and `98d19b60f054cc8045ab9dc9b2df17b93e8ed2eb` (changes requested). Assigned feedback IDs `01a21783-befa-7853-8840-17d004f2736e#1` and `01a217a2-5076-7050-beca-a26b6ea19ed9#1` (write boundary and runtime isolation), `01a217a2-5076-7050-beca-a26b6ea19ed9#2` (dismissal race) are reported fixed and pending reviewer verification; `01a21783-befa-7853-8840-17d004f2736e#2` (missing-login dismissal) previously passed. Reviewer received the implementation and test report directly. No merge without independent human approval of the exact current head.
 
 ## Done
 
