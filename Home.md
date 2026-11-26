@@ -10,12 +10,12 @@ _None._
 
 ## In progress
 
+- [#7 — Implementer launch leaves an unverified Codex pane occupying the worker slot](https://github.com/milyin/hermes-herdr-github-project-manager/issues/7) — [PR #17](https://github.com/milyin/hermes-herdr-github-project-manager/pull/17). Assigned panes: implementer `wM:p9` (admitted follow-up `01a217b5-a4a2-7101-bb2a-384fce849c95`), reviewer `wM:pA` (completed review `01a217ae-0c2f-7980-80a7-f62980314e94`). Both comments: `#7:#17`. Reviewed head: `4aa2b5c37f3658031127aec8c0b1c36cf0d4809f` (changes requested). Assigned feedback IDs: `01a217ae-0c2f-7980-80a7-f62980314e94#1` (allow guarded cleanup for proven no-write refusals), `01a217ae-0c2f-7980-80a7-f62980314e94#2` (preserve verified turn identity and escalate managed turns awaiting approval). Findings and evidence sent directly to the implementer.
 - [#14 — Require independent human approval of the exact PR head before any managed merge](https://github.com/milyin/hermes-herdr-github-project-manager/issues/14) — [PR #15](https://github.com/milyin/hermes-herdr-github-project-manager/pull/15). Assigned panes: implementer `wM:p6` (admitted follow-up `01a217b0-89fa-7c60-a8fc-2d5740eb84d8`), reviewer `wM:p7` (completed review `01a217ab-ea6e-7660-baa1-23f585ac6b13`). Both comments: `#14:#15`. Reviewed heads: `beb617a6a7bf8cb5737c267e9abed6828e4bedf3`, `059712eb92bb39e33f6c458dbcfc36156b4c7198`, `98d19b60f054cc8045ab9dc9b2df17b93e8ed2eb` (changes requested). Assigned feedback IDs: `01a217ab-ea6e-7660-baa1-23f585ac6b13#1` (remove GitHub-specific engine additions) and `01a217ab-ea6e-7660-baa1-23f585ac6b13#2` (prompt-only independent exact-head approval check before a SHA-pinned direct merge). [Owner clarification](https://github.com/milyin/hermes-herdr-github-project-manager/pull/15#issuecomment-7191140641) supersedes the prior runtime-isolation implementation requested under `01a21783-befa-7853-8840-17d004f2736e#1` and `01a217a2-5076-7050-beca-a26b6ea19ed9#1`. Dismissal tests for `01a21783-befa-7853-8840-17d004f2736e#2` and `01a217a2-5076-7050-beca-a26b6ea19ed9#2` passed on the reviewed head; retain fail-closed behavior in the revised workflow. Findings and scope sent directly to the implementer.
 
 ## In review
 
-- [#7 — Implementer launch leaves an unverified Codex pane occupying the worker slot](https://github.com/milyin/hermes-herdr-github-project-manager/issues/7) — [PR #17](https://github.com/milyin/hermes-herdr-github-project-manager/pull/17). Assigned panes: implementer `wM:p9` (completed turn `01a217a1-460d-7e90-8759-d32c5a3bceb3`), reviewer `wM:pA` (admitted turn `01a217ae-0c2f-7980-80a7-f62980314e94`). Both comments: `#7:#17`. Review head: `4aa2b5c37f3658031127aec8c0b1c36cf0d4809f` (verdict pending). Assigned feedback IDs: none.
-
+_None._
 
 ## Done
 
