@@ -10,13 +10,17 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
   GitHub also reports merge conflicts with `main` at the current head. Reconcile the branch and review the resulting head once the runtime-support decision is made.
 
+- [#13 — Guarded close leaves finished worker panes open without deferring closure](https://github.com/milyin/hermes-herdr-github-project-manager/issues/13) — [PR #18](https://github.com/milyin/hermes-herdr-github-project-manager/pull/18), head `b5f576975d479ca2915865fde8292014bdc8fa05`. **Review blocked:** the App helper in reviewer pane `wN:pA` rejected the credential path with `Path requires trusted parent directories`. The reviewer inspected the exact local commit but could not independently verify the remote head or CI; the manager confirmed both through the scoped App, including passing Python 3.10/3.12 CI. Restore the reviewer's approved App access, then re-review the current head. Local engine and isolated transport tests passed per reviewer. Assigned panes: implementer `wN:p9` (completed `01a21842-b4f9-7503-8b8b-00209d8caaec`) and reviewer `wN:pA` (blocked turn `01a2184b-c1e6-77d2-bef3-0eae27c46db1`), both labeled `#13:#18`. No assigned feedback yet.
+
+  Reviewer App access is tracked in [#19](https://github.com/milyin/hermes-herdr-github-project-manager/issues/19).
+
 ## In progress
 
 _None._
 
 ## In review
 
-- [#13 — Guarded close leaves finished worker panes open without deferring closure](https://github.com/milyin/hermes-herdr-github-project-manager/issues/13) — [PR #18](https://github.com/milyin/hermes-herdr-github-project-manager/pull/18). Implementer `wN:p9` completed `01a21842-b4f9-7503-8b8b-00209d8caaec`; reviewer `wN:pA` accepted `01a2184b-c1e6-77d2-bef3-0eae27c46db1` at `b5f576975d479ca2915865fde8292014bdc8fa05` (verdict pending). Both panes labeled `#13:#18`. No assigned feedback yet. PR verifies pane absence before reporting success and records deferred closure on an unverified reply if the pane remains. Python 3.10/3.12 CI passed. Live guarded close is still unavailable for the panes listed under #7.
+_None._
 
 ## Done
 
