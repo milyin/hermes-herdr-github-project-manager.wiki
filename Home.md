@@ -13,11 +13,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-- [#12 — Deliver complete worker handoffs through terminal sessions](https://github.com/milyin/hermes-herdr-github-project-manager/issues/12) — [PR #21](https://github.com/milyin/hermes-herdr-github-project-manager/pull/21), reviewed head `e692394759559d7af0984807c950d2ee33b3d0ba` (changes requested). Reviewer `wN:pE` completed `01a21882-d44f-76d1-a117-bf040952986f`; implementer `wN:pD` accepted follow-up `01a21888-1cd5-7a52-a83f-592549de05a1`. Both labeled `#12:#21`. Assigned feedback `01a21882-d44f-76d1-a117-bf040952986f#1`: check rendered UTF-8 size before provisioning and provide a safe terminal-only recovery path for oversized handoffs. CI passed on Python 3.10/3.12.
+_None._
 
 ## In review
 
-_None._
+- [#12 — Deliver complete worker handoffs through terminal sessions](https://github.com/milyin/hermes-herdr-github-project-manager/issues/12) — [PR #21](https://github.com/milyin/hermes-herdr-github-project-manager/pull/21), head `639c704a12e56477518a5988cbcc5810a8187bba`. Implementer `wN:pD` completed `01a21888-1cd5-7a52-a83f-592549de05a1`; reviewer `wN:pE` accepted `01a2188d-a61d-7e23-a266-b12d158b17c4`. Both labeled `#12:#21`. Assigned feedback `01a21882-d44f-76d1-a117-bf040952986f#1` (oversized handoffs), from head `e692394759559d7af0984807c950d2ee33b3d0ba` (changes requested), awaiting verification. CI passed on Python 3.10/3.12. Indivisible handoffs above 32 KiB still require runtime support.
 
 ## Done
 
