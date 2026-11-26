@@ -13,7 +13,7 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-_None._
+- [#25 — Add Queue subsections to the wiki dashboard](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — implementer `wN:pN` accepted `01a218d0-14ea-7e81-a76a-8501104e867e`, labeled `#25:#-`. No PR, review head, or assigned feedback yet.
 
 ## In review
 
@@ -23,7 +23,7 @@ _None._
 
 - [#11 — Cleanup working directory](https://github.com/milyin/hermes-herdr-github-project-manager/issues/11) — managed allocation and directory retention merged in [PR #24](https://github.com/milyin/hermes-herdr-github-project-manager/pull/24) as `2d34d03066692976a27f5c14d554975cafcead32`. Head `8fc7acdeda92947eb4daa96717b3bd68d051d2a8` received a clean verdict for retention only (`01a218c8-4e7a-7cc0-9311-9f76148d53c8`); Python 3.10/3.12 CI passed. Feedback `01a218bd-4090-7482-be75-3816f8e9acee#1`, `01a218bd-4090-7482-be75-3816f8e9acee#2`, and `01a218bd-4090-7482-be75-3816f8e9acee#3` from `229045df2aeb38d43281126211a3b598341ca579` (changes requested) contained by retention, not resolved for automatic removal. **Issue remains open:** cleanup requires identity-preserving removal, close bound to terminal and turn, and liveness guarantees through removal. Closure deferred (`guarded_close_unavailable`): implementer `wN:pG` (turn `01a218c0-f869-7a03-b577-12f86bede454`) and reviewer `wN:pJ` are both still present and labeled `#11:#24`.
 
-Pane cleanup reconciliation: reviewer `wN:pC` (#16) and implementer `wN:pD` (#12) confirmed absent from `wN`; their IDs remain in the work history. The other six guarded close requests remain deferred.
+Pane cleanup reconciliation: reviewer `wN:pC` (#16) and implementer `wN:pD` (#12) confirmed absent from `wN`; their IDs remain in the work history. Eight remaining close requests are deferred (`guarded_close_unavailable`).
 
 - [#12 — Deliver complete worker handoffs through terminal sessions](https://github.com/milyin/hermes-herdr-github-project-manager/issues/12) — closed by [PR #21](https://github.com/milyin/hermes-herdr-github-project-manager/pull/21). Clean review of `639c704a12e56477518a5988cbcc5810a8187bba` by `wN:pE` (`01a2188d-a61d-7e23-a266-b12d158b17c4`); Python 3.10/3.12 CI passed. Feedback `01a21882-d44f-76d1-a117-bf040952986f#1` from `e692394759559d7af0984807c950d2ee33b3d0ba` verified resolved. Implementer `wN:pD` (turn `01a21888-1cd5-7a52-a83f-592549de05a1`) confirmed absent; reviewer `wN:pE` (`#12:#21`) remains deferred (`guarded_close_unavailable`). Indivisible handoffs above 32 KiB still require runtime support.
 
