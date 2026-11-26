@@ -13,11 +13,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-_None._
+- [#25 — Add Queue subsections to the wiki dashboard](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — [PR #26](https://github.com/milyin/hermes-herdr-github-project-manager/pull/26), `652756f4e0ef8111341b11997119c41fd46ba098` (changes requested). Implementer `wN:pN` accepted `01a218eb-c8de-79f3-88f1-2984bdc388d8`; reviewer `wN:pP` completed `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3`. Both labeled `#25:#26`. Assigned: `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#1` (queue priority on worker-result turns), `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3#2` (regression coverage of workflow instructions). Prior review `8f05ab7163f5b7cd845a2a641936e85b12135051`: `01a218d8-faca-7b42-a67a-70018c13775c#1` resolved (configured reviewer routing); `01a218d8-faca-7b42-a67a-70018c13775c#2` partially addressed (table tests pass; remaining coverage tracked in the new finding).
 
 ## In review
 
-- [#25 — Add Queue subsections to the wiki dashboard](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — [PR #26](https://github.com/milyin/hermes-herdr-github-project-manager/pull/26), head `652756f4e0ef8111341b11997119c41fd46ba098`. Reviewer `wN:pP` accepted `01a218e3-ca6e-7c31-b2fa-d8843b0da9c3`; implementer `wN:pN` completed `01a218dc-730a-7762-8dea-45291664205d`. Both labeled `#25:#26`. Feedback `01a218d8-faca-7b42-a67a-70018c13775c#1` (reviewer routing) and `01a218d8-faca-7b42-a67a-70018c13775c#2` (queue regression tests) from `8f05ab7163f5b7cd845a2a641936e85b12135051` (changes requested) await verification. CI passed on Python 3.10/3.12.
+_None._
 
 ## Done
 
