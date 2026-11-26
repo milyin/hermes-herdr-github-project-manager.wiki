@@ -13,11 +13,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-_None._
+- [#12 — Deliver complete worker handoffs through terminal sessions](https://github.com/milyin/hermes-herdr-github-project-manager/issues/12) — [PR #21](https://github.com/milyin/hermes-herdr-github-project-manager/pull/21), reviewed head `e692394759559d7af0984807c950d2ee33b3d0ba` (changes requested). Reviewer `wN:pE` completed `01a21882-d44f-76d1-a117-bf040952986f`; implementer `wN:pD` accepted follow-up `01a21888-1cd5-7a52-a83f-592549de05a1`. Both labeled `#12:#21`. Assigned feedback `01a21882-d44f-76d1-a117-bf040952986f#1`: check rendered UTF-8 size before provisioning and provide a safe terminal-only recovery path for oversized handoffs. CI passed on Python 3.10/3.12.
 
 ## In review
 
-- [#12 — Deliver complete worker handoffs through terminal sessions](https://github.com/milyin/hermes-herdr-github-project-manager/issues/12) — [PR #21](https://github.com/milyin/hermes-herdr-github-project-manager/pull/21), head `e692394759559d7af0984807c950d2ee33b3d0ba`. Implementer `wN:pD` completed `01a21877-fa05-7712-81a5-26849dcf3c5a`; reviewer `wN:pE` accepted `01a21882-d44f-76d1-a117-bf040952986f`. Both labeled `#12:#21`. CI passed on Python 3.10/3.12. Verdict pending; no assigned feedback yet. Review includes the known 32 KiB prompt limit.
+_None._
 
 ## Done
 
