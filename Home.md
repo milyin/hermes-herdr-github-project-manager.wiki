@@ -17,9 +17,11 @@ _None._
 
 ## In review
 
-- [#11 — Cleanup working directory](https://github.com/milyin/hermes-herdr-github-project-manager/issues/11) — [PR #24](https://github.com/milyin/hermes-herdr-github-project-manager/pull/24), head `8fc7acdeda92947eb4daa96717b3bd68d051d2a8`. Reviewer `wN:pJ` accepted `01a218c8-4e7a-7cc0-9311-9f76148d53c8`; implementer `wN:pG` completed `01a218c0-f869-7a03-b577-12f86bede454`. Both labeled `#11:#24`. Assigned feedback `01a218bd-4090-7482-be75-3816f8e9acee#1`, `01a218bd-4090-7482-be75-3816f8e9acee#2`, and `01a218bd-4090-7482-be75-3816f8e9acee#3` from `229045df2aeb38d43281126211a3b598341ca579` (changes requested) awaits verification. CI passed on Python 3.10/3.12. Managed allocation retains all directories; automatic cleanup remains out of scope pending runtime guarantees.
+_None._
 
 ## Done
+
+- [#11 — Cleanup working directory](https://github.com/milyin/hermes-herdr-github-project-manager/issues/11) — managed allocation and directory retention merged in [PR #24](https://github.com/milyin/hermes-herdr-github-project-manager/pull/24) as `2d34d03066692976a27f5c14d554975cafcead32`. Head `8fc7acdeda92947eb4daa96717b3bd68d051d2a8` received a clean verdict for retention only (`01a218c8-4e7a-7cc0-9311-9f76148d53c8`); Python 3.10/3.12 CI passed. Feedback `01a218bd-4090-7482-be75-3816f8e9acee#1`, `01a218bd-4090-7482-be75-3816f8e9acee#2`, and `01a218bd-4090-7482-be75-3816f8e9acee#3` from `229045df2aeb38d43281126211a3b598341ca579` (changes requested) contained by retention, not resolved for automatic removal. **Issue remains open:** cleanup requires identity-preserving removal, close bound to terminal and turn, and liveness guarantees through removal. Implementer `wN:pG` (turn `01a218c0-f869-7a03-b577-12f86bede454`) and reviewer `wN:pJ`, both labeled `#11:#24`, pending closure.
 
 Pane cleanup reconciliation: reviewer `wN:pC` (#16) and implementer `wN:pD` (#12) confirmed absent from `wN`; their IDs remain in the work history. The other six guarded close requests remain deferred.
 
