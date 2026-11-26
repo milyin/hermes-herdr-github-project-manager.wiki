@@ -13,11 +13,11 @@ Tasks are tracked by issue. Each entry records assigned pane IDs, the PR link, r
 
 ## In progress
 
-- [#25 — Add Queue subsections to the wiki dashboard](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — implementer `wN:pN` accepted `01a218d0-14ea-7e81-a76a-8501104e867e`, labeled `#25:#-`. No PR, review head, or assigned feedback yet.
+_None._
 
 ## In review
 
-_None._
+- [#25 — Add Queue subsections to the wiki dashboard](https://github.com/milyin/hermes-herdr-github-project-manager/issues/25) — [PR #26](https://github.com/milyin/hermes-herdr-github-project-manager/pull/26), head `8f05ab7163f5b7cd845a2a641936e85b12135051`. Reviewer `wN:pP` accepted `01a218d8-faca-7b42-a67a-70018c13775c`; implementer `wN:pN` completed `01a218d0-14ea-7e81-a76a-8501104e867e`. Both labeled `#25:#26`. Python 3.10/3.12 CI passed. Verdict pending; no assigned feedback.
 
 ## Done
 
